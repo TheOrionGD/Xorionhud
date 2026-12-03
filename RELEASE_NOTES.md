@@ -34,16 +34,16 @@ Built with **C# 12** and **.NET 8.0 Windows Forms** using direct Win32 GDI+ inte
 
 | Asset | Type | Description |
 | :--- | :--- | :--- |
-| **`OrionGDWidget.exe`** | Executable | Direct standalone application binary (requires .NET 8.0 Desktop Runtime) |
-| **`OrionGDWidget-v1.0.0-windows-x64.zip`** | Zip Archive | Complete release package including `OrionGDWidget.exe`, dependencies, and runtime configuration |
+| **`XorionhudWidget.exe`** | Executable | Direct standalone application binary (requires .NET 8.0 Desktop Runtime) |
+| **`XorionhudWidget-v1.0.0-windows-x64.zip`** | Zip Archive | Complete release package including `XorionhudWidget.exe`, dependencies, and runtime configuration |
 
 ### Checksums (SHA-256)
 
 ```text
-OrionGDWidget.exe:
+XorionhudWidget.exe:
 3DF499E3A9F44ED386ADFCAA7A2D9022C5FBC29932EE4776A18395DEFEC05637
 
-OrionGDWidget-v1.0.0-windows-x64.zip:
+XorionhudWidget-v1.0.0-windows-x64.zip:
 7051C8BE996F2285165CFBB24EE8856ED2CBD44E9473B0B53AEF585341954E0D
 ```
 
@@ -56,9 +56,9 @@ OrionGDWidget-v1.0.0-windows-x64.zip:
 
 ### Quick Start
 
-1. Download `OrionGDWidget-v1.0.0-windows-x64.zip` (or `OrionGDWidget.exe`).
+1. Download `XorionhudWidget-v1.0.0-windows-x64.zip` (or `XorionhudWidget.exe`).
 2. Extract the archive into a folder of your choice.
-3. Double-click `OrionGDWidget.exe` to launch the HUD widget.
+3. Double-click `XorionhudWidget.exe` to launch the HUD widget.
 4. Drag to reposition anywhere on your desktop. Use the `_` button or system tray icon to minimize/restore.
 
 ---

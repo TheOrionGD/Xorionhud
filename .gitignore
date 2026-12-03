@@ -3,7 +3,7 @@
 [Oo]bj/
 
 # Preserve release binary if shipping standalone executable
-!bin/Release/net8.0-windows/OrionGDWidget.exe
+!bin/Release/net8.0-windows/XorionhudWidget.exe
 
 ## Visual Studio
 .vs/

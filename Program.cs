@@ -1,7 +1,7 @@
 using System;
 using System.Windows.Forms;
 
-namespace OrionGDWidget
+namespace XorionhudWidget
 {
     internal static class Program
     {
@@ -13,13 +13,13 @@ namespace OrionGDWidget
 
             if (args.Length >= 2 && args[0] == "--preview")
             {
-                using var form = new OrionGDForm();
+                using var form = new XorionhudForm();
                 using var bmp = form.RenderToBitmap();
                 bmp.Save(args[1], System.Drawing.Imaging.ImageFormat.Png);
                 return;
             }
 
-            Application.Run(new OrionGDForm());
+            Application.Run(new XorionhudForm());
         }
     }
 }

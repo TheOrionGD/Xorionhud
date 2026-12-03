@@ -70,9 +70,9 @@ A lightweight, hardware-composited 32bpp Windows desktop identity widget built w
 
 ```
 o:\Widget\
-├── OrionGDWidget.csproj       # Project configuration (.NET 8.0-windows WinExe)
+├── XorionhudWidget.csproj       # Project configuration (.NET 8.0-windows WinExe)
 ├── Program.cs                 # Entry point, DPI initialization, and CLI renderer
-├── OrionGDForm.cs             # Main layered window, GDI+ rendering engine & events
+├── XorionhudForm.cs             # Main layered window, GDI+ rendering engine & events
 ├── Projects.md                # Project portfolio documentation
 ├── certificate_report.md      # Certifications, internships & academic records
 ├── .gitignore                 # Git ignore rules for .NET, IDEs, and system files
@@ -125,9 +125,9 @@ dotnet run -- --preview preview.png
 
 ## Customization
 
-The appearance and contents can be customized directly in `OrionGDForm.cs`:
+The appearance and contents can be customized directly in `XorionhudForm.cs`:
 
-- **Color Palette**: Defined near the top of `OrionGDForm.cs` (lines 98–125), including `C_BG_MAIN`, `C_RED_PRIMARY`, `C_RED_SIGNAL`, and border colors.
+- **Color Palette**: Defined near the top of `XorionhudForm.cs` (lines 98–125), including `C_BG_MAIN`, `C_RED_PRIMARY`, `C_RED_SIGNAL`, and border colors.
 - **Focus Areas**: Configured inside `InitElements()` via `_focusCards.Add(...)`.
 - **Skill Chips**: Listed inside `InitElements()` via `_skillPills.Add(...)`.
 - **Internship Experiences**: Listed inside `InitElements()` via `_experienceCards.Add(...)`.
